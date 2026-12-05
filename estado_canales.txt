@@ -1,4 +1,4 @@
 Total fuente: 12527
-Funcionaron esta ronda: 7569
-Lista estable (>=2 exitos en ultimas 3 rondas): 7601
-Generado UTC: 2026-12-04 20:56:19
+Funcionaron esta ronda: 7507
+Lista estable (>=2 exitos en ultimas 3 rondas): 7572
+Generado UTC: 2026-12-05 07:51:24
